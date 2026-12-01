@@ -1,6 +1,6 @@
 # Nihongo Dictionary
 
-A static Japanese learning dictionary with kanji and kana forms, English and Simplified Chinese glosses, topic groups, audio, study progress, and a separate kana reference.
+A static Japanese learning dictionary with kanji and kana forms, English glosses, Simplified Chinese glosses for non-Katakana vocabulary, topic groups, audio, study progress, and a separate kana reference. Katakana uses a bold Japanese Gothic typeface inspired by street signage.
 
 ---
 
